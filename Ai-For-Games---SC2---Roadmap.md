@@ -18,3 +18,4 @@ _--- Hotovo - 12.04.2022_
 - [ ] Skúsiť pridať nejakú konštantu pri prehre, alebo výhre.
 - [ ] Matica akcií za posledný čas? To sme nejako nepochopili. ==== Spýtať sa. Čiže budú 4,4,7 a 1 - Jednotka - Boundary Matrix
 - [ ] Zredukovať na jednu maticu? Toto tiež sme poriadne nepochopili, uvidíme.
+- [ ] Zvýšiť Learning Rate
