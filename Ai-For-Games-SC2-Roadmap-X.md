@@ -1,1 +1,2 @@
-Welcome to the FRI-RL-SC2 wiki!
+Týždeň 07.04.2022 14.04.2022
+***
